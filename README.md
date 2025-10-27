@@ -93,6 +93,4 @@ The program reads a board configuration and a tray of letters from standard inpu
 ### [dictionaries_and_examples](dictionaries_and_examples)
 This folder contains example files for testing the programs. See the readme in this folder for more details.
 
-### [.github/ workflows](.gihub/workflows)
-This folder contains tests for the project structure
 
